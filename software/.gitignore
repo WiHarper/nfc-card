@@ -1,0 +1,3 @@
+# megaTinyCore build output (listing and symbol map), regenerated on every compile
+*.lst
+*.map
