@@ -28,4 +28,4 @@ The ATtiny is flashed over UPDI; its clock speed should be set to 1 MHz. The NFC
 
 ![image](https://wilsonharper.net/assets/img/holidaycard/stack-1400.webp)
 
-NextPCB reached out to sponsor a holiday version, and I made a couple of neat changes outlined [here](https://wilsonharper.net/projects/holidaycard). Big thanks to the NextPCB team for their support. The cards got delivered quickly and look great!
+[NextPCB](https://www.nextpcb.com/) reached out to sponsor a holiday version, and I made a couple of neat changes outlined [here](https://wilsonharper.net/projects/holidaycard). Big thanks to the NextPCB team for their support. The cards got delivered quickly and look great!
