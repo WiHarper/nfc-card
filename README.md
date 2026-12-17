@@ -23,3 +23,9 @@ Like most business cards, this one doesn’t have a battery. When it’s tapped 
 ## Programming
 
 The ATtiny is flashed over UPDI; its clock speed should be set to 1 MHz. The NFC chip is formatted and written using [NXP Tagwriter](https://play.google.com/store/apps/details?id=com.nxp.nfc.tagwriter&hl=en_US). Energy harvesting is enabled by default, and it is easy to add vCard records or a website link.
+
+## Holday Version
+
+![image](https://wilsonharper.net/assets/img/holidaycard/stack-1400.webp)
+
+NextPCB reached out to sponsor a holiday version, and I made a couple of neat changes outlined [here](https://wilsonharper.net/projects/holidaycard)
